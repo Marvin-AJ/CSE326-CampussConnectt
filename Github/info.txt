@@ -1,0 +1,9 @@
+1. Check for the git version
+git --version
+
+2. Initialize the git repo
+git init
+
+// check status - git status
+3. add the files to staging area
+git add 
